@@ -29,7 +29,7 @@ Developed as part of a software engineering project with emphasis on **database 
 
 ---
 
-### [JumboHack 2025 Map](https://github.com/zack-white/jumbohack2025)
+### [JumboMap](https://github.com/zack-white/jumbohack2025)
 An **interactive map tool** built for school events to enable **easy navigation** across venues.  
 Incorporates location-based features for enhanced event experiences.
 
