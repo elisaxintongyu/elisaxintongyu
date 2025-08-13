@@ -4,12 +4,12 @@ I am Elisa Yu, a developer with a strong focus on **Artificial Intelligence** an
 My work spans from building intelligent models for data-driven decision-making to creating practical software tools that improve accessibility and usability.  
 I am passionate about combining **robust algorithms** with **user-centered design** to produce impactful solutions.
 
-📧 **Email:** elisaxintongyu@gmail.com
+📧 **Email:** xintong.yu@tufts.edu
 
 ---
 
 ## 🛠 Skills & Interests
-- **Programming Languages:** Python, JavaScript, SQL
+- **Programming Languages:** Python, JavaScript, Typescript, SQL
 - **Frameworks & Libraries:** scikit-learn, TensorFlow, React, Pandas
 - **Focus Areas:** Machine Learning, Computer Vision, Data Analysis, Web Development
 
